@@ -24,3 +24,6 @@ https://www.youtube.com/watch?v=lkDrG7G77Fg - kā izveidot pogas, kas darbojas
 
 # Portfolio izskats.
 Mans portfolio izskatās nedaudz citādāk kā bija iecerēts, jo man beigās gribējās, lai pogas un  kontakti ir vienā malā.
+
+# Prezentācija
+https://siguldaspilsetasviduss.sharepoint.com/:p:/r/sites/10.kl.Programmanaspamati/_layouts/15/Doc.aspx?sourcedoc=%7BB6B41D0C-555B-4B00-88B6-C1614E181037%7D&file=portfolio15.05.20.pptx&wdOrigin=OFFICECOM-WEB.MAIN.REC&action=edit&mobileredirect=true
